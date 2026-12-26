@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESP32 Electricity Theft Detector | Kazi Jawad</title>
+  <meta name="description" content="Spotting unusual load on a feeder and estimating how far away it is.">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta property="og:title" content="ESP32 Electricity Theft Detector">
+  <meta property="og:description" content="Spotting unusual load on a feeder and estimating how far away it is.">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="../../css/article-reader.css">
+</head>
+<body>
+  <a class="skip-link" href="#article">Skip to article</a>
+  <header class="reader-nav">
+    <a class="reader-brand" href="../../"><span class="brand-mark" aria-hidden="true">KJ</span>Kazi Jawad</a>
+    <a class="reader-back" href="../../#articles">← All projects</a>
+  </header>
+  <main class="reader-surface">
+    <article class="reader-article" id="article">
+      <header>
+        <p class="reader-kicker">Articles &amp; Projects / 09</p>
+        <h1>ESP32 Electricity Theft Detector</h1>
+        <p class="reader-deck">Spotting unusual load on a feeder and estimating how far away it is.</p>
+        <div class="reader-meta">
+          <div class="reader-author">
+            <img src="../../assets/img/author.jpg" alt="" width="38" height="38">
+            <div><span>Written by</span><strong>MD Kazi Jawadul Islam</strong></div>
+          </div>
+          <div class="reader-tags"><span class="reader-tag">IoT &amp; Embedded Systems</span><span class="reader-tag">2 min read</span></div>
+        </div>
+      </header>
+      
+      <div class="reader-copy">
+        <p>This project explores how a microcontroller could flag a suspicious change on a power feeder and suggest where to look.</p>
+<p>It is a Wokwi simulation. Potentiometers stand in for current and voltage sensors, so it demonstrates the detection logic rather than measured field performance.</p>
+        <aside class="reader-highlights" aria-label="Unique features"><p class="reader-highlights-label">What makes it different</p><div><section><h2>Monitor ten feeders</h2><p>A CD74HC4067 multiplexer lets the ESP32 read ten feeder channels and a neutral channel through one analog input.</p></section><section><h2>Compare against a baseline</h2><p>The simulation alarms when feeder current rises by at least 1.5 A and voltage falls by at least 0.5 V.</p></section><section><h2>Estimate and alert</h2><p>A simplified voltage/current model estimates distance, with local LED/buzzer signals and optional Telegram reports.</p></section></div></aside>
+        <section><h2>1. Monitoring channels</h2><p>The CD74HC4067 multiplexer connects ten feeder channels and neutral to one ESP32 analog input. A separate input represents line voltage, and readings are smoothed to reduce noise.</p>
+<p>Potentiometers provide the simulated sensor values in Wokwi. The circuit therefore demonstrates the software logic and does not establish real-world sensing accuracy.</p></section>
+<section><h2>2. Detecting a change</h2><p>A button records the normal condition as a baseline. An alarm is raised when a feeder current rises by at least 1.5 A while voltage falls by at least 0.5 V. The feeder with the largest rise is selected, and the difference between the feeder total and neutral is reported as extra context.</p></section>
+<section><h2>3. A simplified distance estimate</h2><p>The simulation uses distance ≈ ΔV ÷ (ΔI × cable resistance per metre), a combined phase-and-neutral resistance of 0.0023 Ω/m, and a 120 m upper limit. The estimate depends on calibration and cable data and should not be treated as a field measurement.</p></section>
+<section><h2>4. Local and remote alerts</h2><p>An LED and buzzer signal locally. With a bot token configured, a Telegram message reports the feeder, estimated distance, and current and voltage changes. Messages are rate-limited to one every 12 seconds.</p>
+<p>The documentation notes that an “alarm cleared” message can be skipped if an alarm ends within the 12-second limit. The OLED visible in the circuit is not used by the current code.</p></section>
+<section><h2>5. What a real system would require</h2><p>A real installation would need calibrated and isolated sensors, electrical safety design, field testing, and verified secure connections. This simulation is a logic demonstration, not a deployed electricity-monitoring system.</p></section>
+        <nav class="reader-pagination" aria-label="More project articles">
+          <a href="../case-diary/"><span>← Previous project</span><strong>Case Diary</strong></a>
+          <a href="../stranger-things-wall/"><span>Next project →</span><strong>Stranger Things Wall</strong></a>
+        </nav>
+      </div>
+    </article>
+    <footer class="reader-footer">Kazi Jawad · Ideas, experiments &amp; projects</footer>
+  </main>
+</body>
+</html>

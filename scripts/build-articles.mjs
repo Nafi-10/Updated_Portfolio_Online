@@ -14,6 +14,10 @@ for (const [index, project] of projects.entries()) {
   const next = projects[(index + 1) % projects.length];
   const words = [...project.intro, ...(project.highlights || []).flatMap(item => [item.title, item.text]), ...project.sections.flatMap(section => [section.title, ...section.paragraphs])].join(' ').split(/\s+/).length;
   const minutes = Math.max(1, Math.ceil(words / 200));
+  const heroFigure = project.hero ? `<figure class="reader-hero${project.id === 'security-system' ? ' reader-hero--portrait' : ''}">
+        <img src="../../assets/img/projects/${escape(project.hero)}" alt="${escape(project.heroAlt)}" fetchpriority="high">
+        <figcaption>${escape(project.heroCaption)}</figcaption>
+      </figure>` : '';
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -47,10 +51,7 @@ for (const [index, project] of projects.entries()) {
           <div class="reader-tags"><span class="reader-tag">${escape(project.category)}</span><span class="reader-tag">${minutes} min read</span></div>
         </div>
       </header>
-      <figure class="reader-hero${project.id === 'security-system' ? ' reader-hero--portrait' : ''}">
-        <img src="../../assets/img/projects/${escape(project.hero)}" alt="${escape(project.heroAlt)}" fetchpriority="high">
-        <figcaption>${escape(project.heroCaption)}</figcaption>
-      </figure>
+      ${heroFigure}
       <div class="reader-copy">
         ${paragraphs(project.intro)}
         ${project.highlights?.length ? `<aside class="reader-highlights" aria-label="Unique features"><p class="reader-highlights-label">What makes it different</p><div>${project.highlights.map(item => `<section><h2>${escape(item.title)}</h2><p>${escape(item.text)}</p></section>`).join('')}</div></aside>` : ''}

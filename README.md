@@ -25,6 +25,13 @@ The build/ folder already contains the latest ready-to-host static website.
 Upload the contents of build/ to a static web host. The local server and admin
 source are separate from this public build.
 
+## Deploy with Vercel
+
+Import this GitHub repository into Vercel and keep the project root set to the
+repository root. `vercel.json` configures Vercel to run `npm run build:public`
+and publish the generated `build/` folder. Once connected, pushes to the
+production branch will trigger deployments automatically.
+
 ## Main files
 
 - index.html: homepage

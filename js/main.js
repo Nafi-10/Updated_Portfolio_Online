@@ -133,7 +133,7 @@ function renderAllData(data) {
   if (data.infoCards && Array.isArray(data.infoCards)) {
     const container = document.getElementById('info-cards-container');
     if (container) {
-      const order = ['Education', 'Current Role', 'Location', 'Hobbies'];
+      const order = ['Education', 'Recent Role', 'Location', 'Hobbies'];
       const cards = [...data.infoCards].sort((a, b) => {
         const rank = label => order.includes(label) ? order.indexOf(label) : order.length;
         return rank(a.label) - rank(b.label);
@@ -152,7 +152,7 @@ function renderAllData(data) {
         const value = document.createElement('p');
         value.className = 'about-fact-value';
         const [role, ...organization] = String(card.value || '').split(', ');
-        if (card.label === 'Current Role' && organization.length) {
+        if (card.label === 'Recent Role' && organization.length) {
           value.textContent = role;
           const employer = document.createElement('span');
           employer.textContent = organization.join(', ');
@@ -692,11 +692,11 @@ function getDefaultPortfolioData() {
   return {
     personal: {
       name: "MD Kazi Jawadul Islam",
-      tagline: "Passionate about Technology, Research & Innovation",
-      about: "A motivated and detail-oriented Business Analyst with experience in business process analysis, project coordination, digital transformation, and technology-driven business solutions. I have hands-on experience working with CRM, HRM, project management, workflow automation, data collection, reporting, and website development projects, with a strong focus on identifying business requirements and converting them into practical solutions.\n\nI am passionate about using technology to improve organizational efficiency, streamline business processes, and support data-driven decision-making. I also have experience contributing to digital marketing, social media management, content planning, and corporate branding initiatives. Alongside my professional experience, I have worked on an AI-based legal research project involving semantic search, document summarization, and data-driven analysis.\n\nI am a fast learner, problem solver, and team-oriented professional who continuously seeks opportunities to develop my technical, analytical, and business skills while contributing meaningful value to an organization.",
+      tagline: "Business Analyst | Digital Transformation & Technology Solutions",
+      about: "Business Analyst with a Computing and Information System background (Artificial Intelligence major), focused on turning business needs into practical technology solutions. Experienced in business process analysis, project coordination and digital transformation across CRM, HRM, workflow automation, reporting and website projects. Brings a builder’s mindset, backed by project work in web applications, ERP prototyping, IoT systems and AI-based legal technology.\n\nCore competencies: business process analysis, requirements identification, project coordination, workflow automation, data collection and reporting, CRM and HRM projects, digital marketing, content planning, corporate branding, problem solving, and communication.\n\nTechnical skills: Python, JavaScript, TypeScript, C++, HTML, CSS, MySQL, React, Vite, Three.js, Tailwind CSS, Arduino, ESP32, sensor interfacing, and Wokwi. Tools: Microsoft Word, Excel, PowerPoint, VS Code, and Photoshop.",
       email: "kazijawadulislam@gmail.com",
       phone: "01410142580",
-      address: "Asulia, Savar, Dhaka",
+      address: "Ashulia, Savar, Dhaka",
       linkedin: "https://www.linkedin.com/in/jawadul-islam-ab6bb4418",
       facebook: "https://www.facebook.com/jawadul.islam.14490/",
       instagram: "https://www.instagram.com/_jawadul_islam/?hl=en",

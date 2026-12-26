@@ -394,5 +394,272 @@
         "alt": "Kazi Jawad building model with separated roof and cladding"
       }
     ]
+  },
+  {
+    "id": "ain-shohayok",
+    "title": "Ain-Shohayok (আইন-সহায়ক) — AI Legal Technology Platform",
+    "shortTitle": "Ain-Shohayok",
+    "tagline": "A planned legal assistant shaped around the Bangladeshi judicial system.",
+    "keywords": [
+      "Legal technology",
+      "Bangladesh",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Express"
+    ],
+    "category": "AI & Legal Technology",
+    "excerpt": "An in-development interface prototype for cross-lingual legal research, document workflows, court-fee calculations, citizen guidance, and advocate discovery.",
+    "intro": [
+      "Ain-Shohayok explores how advocates and citizens could reach legal research, drafting, and procedural tools from one platform, across Bangla and English material.",
+      "The project is in development. The reviewed version is an interface prototype: no AI model or live legal database is connected, and figures and results in the screens are sample content."
+    ],
+    "highlights": [
+      {
+        "title": "Research and understand",
+        "text": "Prototype screens cover cross-lingual precedent search and structured summaries of uploaded or pasted judgments."
+      },
+      {
+        "title": "Prepare legal documents",
+        "text": "Drafting, translation, and civil plaint checks are represented as workflows; any real output would require review by a qualified lawyer."
+      },
+      {
+        "title": "Plan future services",
+        "text": "Other screens explore court fees, pecuniary jurisdiction, limitation periods, plain-Bangla guidance, advocate discovery, and proof-of-concept summons verification."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Research and understanding",
+        "paragraphs": [
+          "The precedent-search screen is designed for cross-lingual search between Bangla and English judgments. A separate verdict-summarizer screen accepts a pasted or uploaded judgment and presents a structured abstract. These are intended workflows, not connected search or summarization services."
+        ]
+      },
+      {
+        "title": "Preparing legal documents",
+        "paragraphs": [
+          "Screens cover drafting notices, affidavits, and petitions; translating legal documents; and checking a civil plaint for filing defects. The prototype illustrates possible steps while making clear that any real legal document would need qualified lawyer review."
+        ]
+      },
+      {
+        "title": "Services for advocates and citizens",
+        "paragraphs": [
+          "A calculator screen addresses court fees, pecuniary jurisdiction, and limitation periods. The citizen portal presents guidance in plain Bangla, while a marketplace screen illustrates finding advocates by district. Smart Nazir is a proof-of-concept screen for summons-delivery verification using location records and a blockchain audit trail."
+        ]
+      },
+      {
+        "title": "How the prototype is structured",
+        "paragraphs": [
+          "HTML, CSS, and JavaScript pages are served by a small Express server. Shared navigation links the home page, dashboard, tools, profile, pricing, and administration screens."
+        ]
+      },
+      {
+        "title": "What production would require",
+        "paragraphs": [
+          "Next steps include secure accounts and a backend database, a verified legal corpus, search and summarization models with measured accuracy, advocate verification, payments, and privacy protections for client documents. The included project documentation describes the prototype and proposed direction."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case-diary",
+    "title": "Case Diary — Legal Case Management",
+    "shortTitle": "Case Diary",
+    "tagline": "One workspace for cases, hearings, documents, and the work that comes next.",
+    "keywords": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "IndexedDB",
+      "PostgreSQL",
+      "Bangla"
+    ],
+    "category": "Software & Legal Systems",
+    "excerpt": "A bilingual frontend demonstration for advocates, with case records, hearings, calendars, tasks, documents, reports, and team screens.",
+    "intro": [
+      "Case Diary explores how advocates and law chambers in Bangladesh could keep case details, calendars, documents, and follow-up work together and see what needs attention next.",
+      "It is a browser-based frontend demonstration. Sample records are illustrative; this is not a production legal-record system and it does not provide legal advice."
+    ],
+    "highlights": [
+      {
+        "title": "See what is next",
+        "text": "Dashboard summaries, hearing updates, month/week/day calendars, reminders, and tasks connect work to case histories."
+      },
+      {
+        "title": "Work with records",
+        "text": "Cases can be created, edited, searched, filtered, sorted, and archived; documents and reports support preview and export flows."
+      },
+      {
+        "title": "Switch languages",
+        "text": "English and Bangla are supported across navigation, forms, validation, reports, and guides while preserving drafts and entered records."
+      }
+    ],
+    "sections": [
+      {
+        "title": "A view of what is next",
+        "paragraphs": [
+          "The dashboard brings together upcoming hearings, case summaries, a calendar, and pending tasks. Cases can be created, edited, searched, filtered, sorted, and archived, with hearing updates added to each case history.",
+          "Month, week, and day calendar views link back to related cases. Reminders and tasks can be created and marked complete."
+        ]
+      },
+      {
+        "title": "Documents, reports, and teamwork",
+        "paragraphs": [
+          "Sample documents can be uploaded, checked by type and size, previewed where supported, and downloaded again. Reports are calculated from current workspace records and can be exported as JSON; case lists can be exported as CSV.",
+          "Team screens preview invitations, roles, case access, and seat limits. Subscription plans are demonstrated without collecting payment."
+        ]
+      },
+      {
+        "title": "English and Bangla",
+        "paragraphs": [
+          "Users can switch between English and Bangla across navigation, forms, validation, reports, and section guides. Changing the language keeps drafts in place, and legal records stay exactly as entered."
+        ]
+      },
+      {
+        "title": "How the prototype is structured",
+        "paragraphs": [
+          "The interface uses React, TypeScript, and Vite. Records and uploaded files are saved in the browser with IndexedDB behind a storage adapter that could later be replaced by a server. Component tests use Vitest and React Testing Library; end-to-end journeys use Playwright.",
+          "A PostgreSQL schema with migrations and row-level security is included, but the frontend is not connected to it."
+        ]
+      },
+      {
+        "title": "What production would require",
+        "paragraphs": [
+          "Production use would need real authentication, a backend API, server-enforced permissions, private file storage, backups, notification delivery, and payment integration."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "esp32-electricity-theft-detector",
+    "title": "ESP32 Electricity Theft Detector",
+    "shortTitle": "ESP32 Theft Detector",
+    "tagline": "Spotting unusual load on a feeder and estimating how far away it is.",
+    "keywords": [
+      "ESP32",
+      "C++",
+      "CD74HC4067",
+      "Telegram Bot API",
+      "Wokwi"
+    ],
+    "category": "IoT & Embedded Systems",
+    "excerpt": "A Wokwi simulation that monitors ten feeder channels and neutral, flags a suspected change, estimates distance, and can send Telegram alerts.",
+    "intro": [
+      "This project explores how a microcontroller could flag a suspicious change on a power feeder and suggest where to look.",
+      "It is a Wokwi simulation. Potentiometers stand in for current and voltage sensors, so it demonstrates the detection logic rather than measured field performance."
+    ],
+    "highlights": [
+      {
+        "title": "Monitor ten feeders",
+        "text": "A CD74HC4067 multiplexer lets the ESP32 read ten feeder channels and a neutral channel through one analog input."
+      },
+      {
+        "title": "Compare against a baseline",
+        "text": "The simulation alarms when feeder current rises by at least 1.5 A and voltage falls by at least 0.5 V."
+      },
+      {
+        "title": "Estimate and alert",
+        "text": "A simplified voltage/current model estimates distance, with local LED/buzzer signals and optional Telegram reports."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Monitoring channels",
+        "paragraphs": [
+          "The CD74HC4067 multiplexer connects ten feeder channels and neutral to one ESP32 analog input. A separate input represents line voltage, and readings are smoothed to reduce noise.",
+          "Potentiometers provide the simulated sensor values in Wokwi. The circuit therefore demonstrates the software logic and does not establish real-world sensing accuracy."
+        ]
+      },
+      {
+        "title": "Detecting a change",
+        "paragraphs": [
+          "A button records the normal condition as a baseline. An alarm is raised when a feeder current rises by at least 1.5 A while voltage falls by at least 0.5 V. The feeder with the largest rise is selected, and the difference between the feeder total and neutral is reported as extra context."
+        ]
+      },
+      {
+        "title": "A simplified distance estimate",
+        "paragraphs": [
+          "The simulation uses distance ≈ ΔV ÷ (ΔI × cable resistance per metre), a combined phase-and-neutral resistance of 0.0023 Ω/m, and a 120 m upper limit. The estimate depends on calibration and cable data and should not be treated as a field measurement."
+        ]
+      },
+      {
+        "title": "Local and remote alerts",
+        "paragraphs": [
+          "An LED and buzzer signal locally. With a bot token configured, a Telegram message reports the feeder, estimated distance, and current and voltage changes. Messages are rate-limited to one every 12 seconds.",
+          "The documentation notes that an “alarm cleared” message can be skipped if an alarm ends within the 12-second limit. The OLED visible in the circuit is not used by the current code."
+        ]
+      },
+      {
+        "title": "What a real system would require",
+        "paragraphs": [
+          "A real installation would need calibrated and isolated sensors, electrical safety design, field testing, and verified secure connections. This simulation is a logic demonstration, not a deployed electricity-monitoring system."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger-things-wall",
+    "title": "Stranger Things Wall",
+    "shortTitle": "Stranger Things Wall",
+    "tagline": "Typed messages, spelled out one light at a time.",
+    "keywords": [
+      "Arduino Nano",
+      "C++",
+      "74HC595",
+      "LEDs",
+      "Piezo buzzer"
+    ],
+    "category": "IoT & Embedded Systems",
+    "excerpt": "An Arduino Nano message wall that maps serial text to 26 letter LEDs, with per-letter tones and five named visual effects.",
+    "intro": [
+      "Inspired by the light wall in the series Stranger Things, this project turns text typed on a computer into a sequence of lit letters with sound.",
+      "The display combines 26 letter LEDs, an Arduino Nano, shift registers, and a piezo buzzer to make serial input and predefined effects visible."
+    ],
+    "highlights": [
+      {
+        "title": "Spell serial messages",
+        "text": "Letters A to Z each map to an LED; messages light in order, with a different buzzer pitch for each letter and a pause at spaces."
+      },
+      {
+        "title": "Five special modes",
+        "text": "Demogorgon, Upside Down, Run, Christmas, and Mind Flayer effects each combine a distinct light pattern and sound."
+      },
+      {
+        "title": "Reduce output pins",
+        "text": "Four 74HC595 shift registers let the Arduino Nano control the many LEDs using three pins."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Spelling a message",
+        "paragraphs": [
+          "A word sent through the Serial Monitor is spelled out in order across the 26 LEDs, one for each letter A to Z. A different buzzer pitch accompanies each letter, and spaces add a pause."
+        ]
+      },
+      {
+        "title": "Five special modes",
+        "paragraphs": [
+          "Demogorgon uses a fast strobe and screeching tones. Upside Down displays random letters with low growls and uneven pauses. Run chases quickly from A to Z and back. Christmas alternates blink patterns. Mind Flayer uses a heartbeat-style pulse."
+        ]
+      },
+      {
+        "title": "The hardware",
+        "paragraphs": [
+          "An Arduino Nano drives four 74HC595 shift registers, controlling the many LEDs with only three pins. A piezo buzzer provides the sound."
+        ]
+      },
+      {
+        "title": "How the code is organized",
+        "paragraphs": [
+          "Serial input is checked for a command; anything else is treated as a message. Each mode has its own function, with shared helpers to light one letter or set all outputs."
+        ]
+      },
+      {
+        "title": "Possible next steps",
+        "paragraphs": [
+          "Potential extensions include wireless input from a phone, adjustable speed, and non-blocking timing so a running effect can be interrupted."
+        ]
+      }
+    ]
   }
 ]

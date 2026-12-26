@@ -6,13 +6,12 @@ function initTyped(stringsArray) {
   if (!targetElement || typeof Typed === 'undefined') return;
 
   const stringsToUse = (stringsArray && stringsArray.length > 0) ? stringsArray : [
-    "B.Sc Student in Computing & Information System",
-    "AI Enthusiast",
-    "Cyber Security Interested",
-    "IoT Explorer",
     "Business Analyst at Akand Engineering",
-    "Graphics Designer",
-    "Campus Ambassador"
+    "Digital Transformation & Business Analysis",
+    "AI Legal Technology",
+    "Web Applications & IoT",
+    "CIS Student | Artificial Intelligence Major",
+    "Graphics Designer"
   ];
 
   if (typedInstance) {

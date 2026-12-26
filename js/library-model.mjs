@@ -17,9 +17,11 @@ export function mergeProjectDocuments(projects, entries = []) {
     excerpt: project.excerpt,
     category: project.category,
     href: `articles/${project.id}/`,
-    thumbnail: `assets/img/projects/${project.hero}`,
+    ...(project.hero ? {
+      thumbnail: `assets/img/projects/${project.hero}`,
+      images: [{ src: `assets/img/projects/${project.hero}`, alt: project.heroAlt }, ...(project.images || [])]
+    } : {}),
     ...(project.pdf ? { pdf: `articles/documents/${project.pdf}` } : {}),
-    images: [{ src: `assets/img/projects/${project.hero}`, alt: project.heroAlt }, ...(project.images || [])]
   }));
   const byId = new Map(defaults.map(entry => [entry.id, entry]));
   const result = entries.map(entry => byId.has(entry.id)

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stranger Things Wall | Kazi Jawad</title>
+  <meta name="description" content="Typed messages, spelled out one light at a time.">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta property="og:title" content="Stranger Things Wall">
+  <meta property="og:description" content="Typed messages, spelled out one light at a time.">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="../../css/article-reader.css">
+</head>
+<body>
+  <a class="skip-link" href="#article">Skip to article</a>
+  <header class="reader-nav">
+    <a class="reader-brand" href="../../"><span class="brand-mark" aria-hidden="true">KJ</span>Kazi Jawad</a>
+    <a class="reader-back" href="../../#articles">← All projects</a>
+  </header>
+  <main class="reader-surface">
+    <article class="reader-article" id="article">
+      <header>
+        <p class="reader-kicker">Articles &amp; Projects / 10</p>
+        <h1>Stranger Things Wall</h1>
+        <p class="reader-deck">Typed messages, spelled out one light at a time.</p>
+        <div class="reader-meta">
+          <div class="reader-author">
+            <img src="../../assets/img/author.jpg" alt="" width="38" height="38">
+            <div><span>Written by</span><strong>MD Kazi Jawadul Islam</strong></div>
+          </div>
+          <div class="reader-tags"><span class="reader-tag">IoT &amp; Embedded Systems</span><span class="reader-tag">2 min read</span></div>
+        </div>
+      </header>
+      
+      <div class="reader-copy">
+        <p>Inspired by the light wall in the series Stranger Things, this project turns text typed on a computer into a sequence of lit letters with sound.</p>
+<p>The display combines 26 letter LEDs, an Arduino Nano, shift registers, and a piezo buzzer to make serial input and predefined effects visible.</p>
+        <aside class="reader-highlights" aria-label="Unique features"><p class="reader-highlights-label">What makes it different</p><div><section><h2>Spell serial messages</h2><p>Letters A to Z each map to an LED; messages light in order, with a different buzzer pitch for each letter and a pause at spaces.</p></section><section><h2>Five special modes</h2><p>Demogorgon, Upside Down, Run, Christmas, and Mind Flayer effects each combine a distinct light pattern and sound.</p></section><section><h2>Reduce output pins</h2><p>Four 74HC595 shift registers let the Arduino Nano control the many LEDs using three pins.</p></section></div></aside>
+        <section><h2>1. Spelling a message</h2><p>A word sent through the Serial Monitor is spelled out in order across the 26 LEDs, one for each letter A to Z. A different buzzer pitch accompanies each letter, and spaces add a pause.</p></section>
+<section><h2>2. Five special modes</h2><p>Demogorgon uses a fast strobe and screeching tones. Upside Down displays random letters with low growls and uneven pauses. Run chases quickly from A to Z and back. Christmas alternates blink patterns. Mind Flayer uses a heartbeat-style pulse.</p></section>
+<section><h2>3. The hardware</h2><p>An Arduino Nano drives four 74HC595 shift registers, controlling the many LEDs with only three pins. A piezo buzzer provides the sound.</p></section>
+<section><h2>4. How the code is organized</h2><p>Serial input is checked for a command; anything else is treated as a message. Each mode has its own function, with shared helpers to light one letter or set all outputs.</p></section>
+<section><h2>5. Possible next steps</h2><p>Potential extensions include wireless input from a phone, adjustable speed, and non-blocking timing so a running effect can be interrupted.</p></section>
+        <nav class="reader-pagination" aria-label="More project articles">
+          <a href="../esp32-electricity-theft-detector/"><span>← Previous project</span><strong>ESP32 Theft Detector</strong></a>
+          <a href="../nexora/"><span>Next project →</span><strong>NEXORA</strong></a>
+        </nav>
+      </div>
+    </article>
+    <footer class="reader-footer">Kazi Jawad · Ideas, experiments &amp; projects</footer>
+  </main>
+</body>
+</html>

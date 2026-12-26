@@ -2,20 +2,21 @@
   "hero": {
     "name": "MD Kazi Jawadul Islam",
     "greeting": "Hello, I'm 👋",
-    "tagline": "Passionate about Technology, Research & Innovation",
+    "tagline": "Business Analyst | Digital Transformation & Technology Solutions",
     "typedRoles": [
-      "B.Sc Student in Computing & Information System",
-      "AI Enthusiast",
-      "Cyber Security Interested",
-      "IoT Explorer",
-      "Business Analyst at Akand Engineering",
+      "Digital Transformation & Business Analysis",
+      "AI Legal Technology",
+      "Web Applications & IoT",
+      "CIS Student | Artificial Intelligence Major",
       "Graphics Designer",
-      "Campus Ambassador"
+      "Student Counselor Intern at Admission.ac",
+      "Business Analyst at Akand Engineering",
+      "Student Counselor Intern at Admission.ac"
     ]
   },
   "about": {
     "photo": "assets/img/Kazi_Jawad.jpg",
-    "bio": "A motivated and detail-oriented Business Analyst with experience in business process analysis, project coordination, digital transformation, and technology-driven business solutions. I have hands-on experience working with CRM, HRM, project management, workflow automation, data collection, reporting, and website development projects, with a strong focus on identifying business requirements and converting them into practical solutions.\n\nI am passionate about using technology to improve organizational efficiency, streamline business processes, and support data-driven decision-making. I also have experience contributing to digital marketing, social media management, content planning, and corporate branding initiatives. Alongside my professional experience, I have worked on an AI-based legal research project involving semantic search, document summarization, and data-driven analysis.\n\nI am a fast learner, problem solver, and team-oriented professional who continuously seeks opportunities to develop my technical, analytical, and business skills while contributing meaningful value to an organization.",
+    "bio": "Business Analyst with a Computing and Information System background (Artificial Intelligence major), focused on turning business needs into practical technology solutions. Experienced in business process analysis, project coordination and digital transformation across CRM, HRM, workflow automation, reporting and website projects. Brings a builder’s mindset, backed by project work in web applications, ERP prototyping, IoT systems and AI-based legal technology.\n\nCore competencies: business process analysis, requirements identification, project coordination, workflow automation, data collection and reporting, CRM and HRM projects, digital marketing, content planning, corporate branding, problem solving, and communication.\n\nTechnical skills: Python, JavaScript, TypeScript, C++, HTML, CSS, MySQL, React, Vite, Three.js, Tailwind CSS, Arduino, ESP32, sensor interfacing, and Wokwi. Tools: Microsoft Word, Excel, PowerPoint, VS Code, and Photoshop.",
     "infoCards": [
       {
         "icon": "fas fa-graduation-cap",
@@ -25,23 +26,26 @@
       {
         "icon": "fas fa-map-marker-alt",
         "title": "Location",
-        "text": "Asulia, Savar, Dhaka"
+        "text": "Ashulia, Savar, Dhaka"
       },
       {
         "icon": "fas fa-briefcase",
-        "title": "Current Role",
+        "title": "Recent Role",
         "text": "Business Analyst, Akand Eng."
       },
       {
         "icon": "fas fa-heart",
         "title": "Hobbies",
-        "text": "Music, Research, IoT"
+        "text": "Research, Cyber Security, IoT, Music"
       }
     ],
     "certifications": [
       "AWS Cloud Foundations",
       "Destination Expo 2023",
-      "Destination Expo 2024"
+      "Destination Expo 2024",
+      "Fun with Code (2022)",
+      "Fun with Code 2.0 (2023)",
+      "Bassist, The Unnamed (2019–2022)"
     ]
   },
   "socials": {
@@ -131,14 +135,20 @@
     {
       "role": "Business Analyst",
       "org": "Akand Engineering",
-      "date": "April 2026 - Present",
-      "desc": "Analyzing business processes and contributing to engineering solutions."
+      "date": "April 2026 - September 2026",
+      "desc": "Analyze business processes and contribute to engineering solutions."
     },
     {
       "role": "Director of Social Circle",
       "org": "Study Abroad Forum, Bangladesh",
       "date": "May 2024 - December 2025",
       "desc": "Led social initiatives and managed community engagement."
+    },
+    {
+      "role": "Graphics Designer",
+      "org": "Study Abroad Forum, Bangladesh",
+      "date": "January 2023 - December 2025",
+      "desc": "Created visual content for social media and events."
     },
     {
       "role": "Executive Member",
@@ -148,15 +158,15 @@
     },
     {
       "role": "Campus Ambassador",
-      "org": "Team Matrix - Elite Hackers",
+      "org": "Team Matrix – Elite Hackers",
       "date": "2023 - 2024",
       "desc": "Represented the cybersecurity team and promoted tech culture on campus."
     },
     {
-      "role": "Graphics Designer",
-      "org": "Study Abroad Forum, Bangladesh",
-      "date": "January 2023 - December 2025",
-      "desc": "Created visual content for social media and events."
+      "role": "Student Counselor (Student Intern)",
+      "org": "Admission.ac",
+      "date": "July 2023 - December 2023",
+      "desc": "Student counselor internship."
     },
     {
       "role": "Participant",
@@ -180,7 +190,7 @@
   "education": [
     {
       "icon": "fas fa-university",
-      "degree": "B.Sc in Computing & Information System",
+      "degree": "B.Sc in Computing and Information System (CIS)",
       "major": "Major: Artificial Intelligence",
       "institution": "Daffodil International University",
       "year": "2022 - Present",
@@ -189,7 +199,7 @@
     {
       "icon": "fas fa-school",
       "degree": "HSC in Science",
-      "major": "English Version",
+      "major": "Science",
       "institution": "Islamabad Collegiate College, Khulna",
       "year": "Completed: 2021",
       "badge": "GPA: 5.00 / 5.00"
@@ -197,7 +207,7 @@
     {
       "icon": "fas fa-graduation-cap",
       "degree": "SSC in Science",
-      "major": "English Version",
+      "major": "Science",
       "institution": "BAF Shaheen School, Jashore",
       "year": "Completed: 2018",
       "badge": "GPA: 4.89 / 5.00"
@@ -218,13 +228,13 @@
       "category": "Software & Business Systems",
       "href": "articles/nexora/",
       "thumbnail": "assets/img/projects/nexora.png",
-      "pdf": "articles/documents/NEXORA_Project_Documentation.pdf",
       "images": [
         {
           "src": "assets/img/projects/nexora.png",
           "alt": "NEXORA project cover showing its multi-business platform identity and frontend prototype scope"
         }
-      ]
+      ],
+      "pdf": "articles/documents/NEXORA_Project_Documentation.pdf"
     },
     {
       "id": "security-system",
@@ -240,13 +250,13 @@
       "category": "Embedded Systems",
       "href": "articles/security-system/",
       "thumbnail": "assets/img/projects/security-system.jpg",
-      "pdf": "articles/documents/Missile_Tracking_Security_System_Documentation.pdf",
       "images": [
         {
           "src": "assets/img/projects/security-system.jpg",
           "alt": "The educational Arduino prototype displayed beside a laptop, with a model building, gate, sensor assembly, and toy aircraft"
         }
-      ]
+      ],
+      "pdf": "articles/documents/Missile_Tracking_Security_System_Documentation.pdf"
     },
     {
       "id": "flipbook-catalogue",
@@ -262,13 +272,13 @@
       "category": "Web & Interaction Design",
       "href": "articles/flipbook-catalogue/",
       "thumbnail": "assets/img/projects/flipbook-catalogue.jpg",
-      "pdf": "articles/documents/Flipbook_Catalogue_Project_Documentation.pdf",
       "images": [
         {
           "src": "assets/img/projects/flipbook-catalogue.jpg",
           "alt": "Concept illustration of a large spiral-bound digital furniture catalogue displayed in a design studio"
         }
-      ]
+      ],
+      "pdf": "articles/documents/Flipbook_Catalogue_Project_Documentation.pdf"
     },
     {
       "id": "maison-velour",
@@ -419,14 +429,99 @@
           "alt": "Illustration of role, task, context, and format flowing into a clear prompt and a reviewed response."
         }
       ]
+    },
+    {
+      "id": "ain-shohayok",
+      "collection": "projects",
+      "title": "Ain-Shohayok — AI Legal Technology Platform",
+      "tagline": "An in-development legal technology platform for Bangladesh.",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Express",
+        "Legal technology"
+      ],
+      "excerpt": "Prototype screens for semantic legal search, verdict summaries, document drafting and translation, court fee calculation, and a lawyer marketplace.",
+      "category": "AI & Legal Technology",
+      "href": "articles/ain-shohayok/",
+      "documents": [
+        {
+          "url": "articles/documents/ain-shohayok.md",
+          "title": "Project documentation (Markdown)"
+        }
+      ]
+    },
+    {
+      "id": "case-diary",
+      "collection": "projects",
+      "title": "Case Diary — Legal Case Management",
+      "tagline": "A bilingual case management frontend concept for advocates.",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "IndexedDB",
+        "PostgreSQL"
+      ],
+      "excerpt": "Frontend demo for hearings, calendar, documents, tasks, and reports in English and Bangla, with a PostgreSQL schema for a future backend.",
+      "category": "Software & Business Systems",
+      "href": "articles/case-diary/",
+      "documents": [
+        {
+          "url": "articles/documents/case-diary.md",
+          "title": "Project documentation (Markdown)"
+        }
+      ]
+    },
+    {
+      "id": "esp32-electricity-theft-detector",
+      "collection": "projects",
+      "title": "ESP32 Electricity Theft Detector",
+      "tagline": "A feeder monitoring simulation designed to flag suspected electricity theft.",
+      "keywords": [
+        "ESP32",
+        "C++",
+        "Telegram Bot API",
+        "Wokwi"
+      ],
+      "excerpt": "Simulation monitoring ten feeders and neutral to flag suspected theft, estimate its distance, and send alerts.",
+      "category": "IoT & Embedded Systems",
+      "href": "articles/esp32-electricity-theft-detector/",
+      "documents": [
+        {
+          "url": "articles/documents/esp32-theft-detector.md",
+          "title": "Project documentation (Markdown)"
+        }
+      ]
+    },
+    {
+      "id": "stranger-things-wall",
+      "collection": "projects",
+      "title": "Stranger Things Wall",
+      "tagline": "An Arduino LED message wall with sound and five visual effects.",
+      "keywords": [
+        "Arduino Nano",
+        "C++",
+        "74HC595"
+      ],
+      "excerpt": "A 26-LED wall that spells serial input, with sound and five effect modes.",
+      "category": "IoT & Embedded Systems",
+      "href": "articles/stranger-things-wall/",
+      "documents": [
+        {
+          "url": "articles/documents/stranger-things-wall.md",
+          "title": "Project documentation (Markdown)"
+        }
+      ]
     }
   ],
   "contact": {
     "email": "kazijawadulislam@gmail.com",
     "phone": "01410142580",
-    "location": "Asulia, Savar, Dhaka"
+    "location": "Ashulia, Savar, Dhaka"
   },
   "resume": {
-    "summary": "A motivated and detail-oriented Business Analyst with experience in business process analysis, project coordination, digital transformation, and technology-driven business solutions. I have hands-on experience working with CRM, HRM, project management, workflow automation, data collection, reporting, and website development projects, with a strong focus on identifying business requirements and converting them into practical solutions.\n\nI am passionate about using technology to improve organizational efficiency, streamline business processes, and support data-driven decision-making. I also have experience contributing to digital marketing, social media management, content planning, and corporate branding initiatives. Alongside my professional experience, I have worked on an AI-based legal research project involving semantic search, document summarization, and data-driven analysis.\n\nI am a fast learner, problem solver, and team-oriented professional who continuously seeks opportunities to develop my technical, analytical, and business skills while contributing meaningful value to an organization."
+    "summary": "Business Analyst with a Computing and Information System background (Artificial Intelligence major), focused on turning business needs into practical technology solutions. Experienced in business process analysis, project coordination and digital transformation across CRM, HRM, workflow automation, reporting and website projects. Brings a builder’s mindset, backed by project work in web applications, ERP prototyping, IoT systems and AI-based legal technology.",
+    "url": "assets/documents/MD_Kazi_Jawadul_Islam_CV.pdf"
   }
 }
